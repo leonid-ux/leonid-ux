@@ -31,14 +31,17 @@
 
 ### [Lets Todo](https://github.com/Leonid-ux/lets-todo)
 
-Минималистичное приложение для управления **задачами, привычками и событиями**. Умный ввод на естественном языке, трекеры активности, таймеры и персональная статистика.
+**One line. One task. No extra clicks.** A minimalist, local-first task manager and habit tracker for Windows and Android. Capture tasks with smart input, track habits and time, and sync devices on your local network without a cloud account.
 
-[![Lets Todo — менеджер задач и привычек](https://github.com/user-attachments/assets/d4cb464c-5a8a-43b8-af7a-b7ac3af390da)](https://github.com/Leonid-ux/lets-todo)
+[![Lets Todo — Windows and Android, smart task input and habit tracking](assets/lets-todo-banner.png)](https://github.com/Leonid-ux/lets-todo)
 
 [![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows11&logoColor=white)](https://github.com/Leonid-ux/lets-todo/releases/latest)
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/Leonid-ux/lets-todo/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Leonid-ux/lets-todo/total?style=flat-square&color=B66A50&label=Downloads)](https://github.com/Leonid-ux/lets-todo/releases)
 [![Version](https://img.shields.io/github/v/release/Leonid-ux/lets-todo?style=flat-square&color=238636&label=Version)](https://github.com/Leonid-ux/lets-todo/releases/latest)
 [![Stars](https://img.shields.io/github/stars/Leonid-ux/lets-todo?style=flat-square&color=666666&label=Stars)](https://github.com/Leonid-ux/lets-todo/stargazers)
+
+[Download](https://github.com/Leonid-ux/lets-todo/releases/latest) · [Explore features](https://github.com/Leonid-ux/lets-todo#features) · [What's new](https://github.com/Leonid-ux/lets-todo/blob/main/CHANGELOG.eng.md)
 
 ---
 
