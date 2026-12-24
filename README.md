@@ -6,7 +6,7 @@
 
 Мой опыт охватывает **медицинское ПО, корпоративные системы, промышленную автоматизацию, CMS и IoT**. Разрабатываю UX-логику, формирую дизайн-системы и создаю масштабируемые интерфейсные решения.
 
-Развиваюсь на стыке **дизайна и разработки**: работаю с HTML/CSS, Git и AI-assisted development. Создаю собственные приложения **Lets Dashboard** и **Lets Todo**, самостоятельно проходя путь от идеи и проектирования до работающего продукта.
+Развиваюсь на стыке **дизайна и разработки**: работаю с HTML/CSS, Git и AI-assisted development. Создаю собственные приложения **Lets Dashboard**, **Lets Todo** и **Lets Play**, самостоятельно проходя путь от идеи и проектирования до работающего продукта.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-252525?style=flat-square&logo=readme&logoColor=white)](https://leonidts.tilda.ws/)
 [![Figma](https://img.shields.io/badge/Figma-252525?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com/@leonid)
@@ -45,9 +45,25 @@
 
 ---
 
+### [Lets Play](https://github.com/Leonid-ux/lets-play)
+
+**Your music. Your devices. Your way.** A local-first music player for Windows and Android. Listen offline, manage albums and playlists, discover music with My Wave and sync your own library and playback between devices over a local network.
+
+[![Lets Play — local music player for Windows and Android](assets/lets-play-banner.png)](https://github.com/Leonid-ux/lets-play)
+
+[![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows11&logoColor=white)](https://github.com/Leonid-ux/lets-play/releases/latest)
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/Leonid-ux/lets-play/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Leonid-ux/lets-play/total?style=flat-square&color=B66A50&label=Downloads)](https://github.com/Leonid-ux/lets-play/releases)
+[![Version](https://img.shields.io/github/v/release/Leonid-ux/lets-play?style=flat-square&color=238636&label=Version)](https://github.com/Leonid-ux/lets-play/releases/latest)
+[![Stars](https://img.shields.io/github/stars/Leonid-ux/lets-play?style=flat-square&color=666666&label=Stars)](https://github.com/Leonid-ux/lets-play/stargazers)
+
+[Download](https://github.com/Leonid-ux/lets-play/releases/latest) · [Explore features](https://github.com/Leonid-ux/lets-play#features) · [What's new](https://github.com/Leonid-ux/lets-play/blob/main/CHANGELOG.eng.md)
+
+---
+
 ## Поддержать проекты
 
-Lets Dashboard и Lets Todo — независимые проекты, которые я разрабатываю в свободное время. Если приложения оказались полезными, вы можете поддержать их дальнейшее развитие.
+Lets Dashboard, Lets Todo и Lets Play — независимые проекты, которые я разрабатываю в свободное время. Если приложения оказались полезными, вы можете поддержать их дальнейшее развитие.
 
 <a href="https://www.donationalerts.com/r/leonid_ux">
   <img src="https://files.donationalerts.com/uploads/qr/11750644/qr_d3265ffca371884a4c0e9167371b7393.png" alt="QR-код DonationAlerts" width="168">
